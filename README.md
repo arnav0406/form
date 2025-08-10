@@ -1,1 +1,1 @@
-# form
+This is another page where I used my knowledge of forms method in html and styled in css. This was just for the practice.
